@@ -1,0 +1,20 @@
+1. What is the difference between forEach and for...of? When would you use each? (0.5 Grade)
+forEach is array method used to loop over items and return nothing (undefinid)
+for of is a loop used to iterate over arrays or strings
+
+2. What is hoisting and what is the Temporal Dead Zone (TDZ)? Explain with examples. (0.5 Grade)
+
+hoisting is the  variable and function declarations are moved to the top of their scope before the code runs
+
+Temporal Dead Zone (TDZ) is the time between entering a block and initializing a variable declared with let or const, where the variable cannot be accessed.
+
+3. What are the main differences between == and ===? (0.5 Grade)
+== is called loose equality while === is called strict equality , the main difference between them is that == compares only values and perform type coercion while === compares both values and datatypes and dont  perform type coercion
+
+
+4. Explain how try-catch works and why it is important in async operations. (0.5 Grade)
+ is used to handle the errors
+5. What’s the difference between type conversion and coercion? Provide examples of each. (0.5 Grade)
+
+type conversion is converting datatype of an value to another datatype using built in function as String(123) --> will give "123"
+while type coearcion is converting datatype of one of the operands when needed in an expression as "5"+3-->  3 is converted into string and will concatenate to give "53"
